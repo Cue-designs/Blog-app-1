@@ -1,9 +1,10 @@
 import React, { useContext } from 'react';
 import { Link } from 'react-router-dom';
 import { BlogContext } from '../context/BlogContext';
-
 const Navbar = () => {
   const { user, logout, darkMode, toggleDarkMode } = useContext(BlogContext);
+
+
 
   return (
     <nav className="bg-blue-600 dark:bg-gray-800 text-white p-4 shadow-md">
@@ -18,7 +19,7 @@ const Navbar = () => {
           <Link to="/" className="hover:underline">Home</Link>
           {user ? (
             <>
-              <Link to="/create" className="hover:underline">Create Post</Link>
+              <Link to="/create" className="hover:opacity-75 hover:scale-105">Create Post</Link>
               <span>Welcome, {user}</span>
               <button onClick={logout} className="bg-red-500 px-3 py-1 rounded hover:bg-red-600">Logout</button>
             </>

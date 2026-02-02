@@ -1,3 +1,4 @@
+
 import React, { useContext } from 'react';
 import { Link } from 'react-router-dom';
 import { BlogContext } from '../context/BlogContext';
@@ -10,8 +11,8 @@ const Home = () => {
     <div>
       {/* Hero Section */}
       <div className="bg-blue-500 dark:bg-gray-700 text-white p-8 rounded-lg mb-8 text-center">
-        <h1 className="text-4xl font-bold mb-2">Welcome to Our Blog</h1>
-        <p className="text-lg">Discover insightful articles and stories</p>
+        <h1 className="text-4xl font-bold mb-2">Welcome to My Blog</h1>
+        <p className="text-lg">Discover insightful articles and stories and share them with everyone</p>
       </div>
 
       <h1 className="text-3xl font-bold mb-6 dark:text-gray-200">Blog Posts</h1>
